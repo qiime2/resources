@@ -41,7 +41,7 @@ To find classifiers for use with 2026.4 and later, reference the following sites
 ```{card}
 :header: **GTDB classifiers**
 
-**Download**: https://zenodo.org/records/19446102\
+**Download**: https://doi.org/10.5281/zenodo.19446101\
 **Citations**: @Robeson2020-ax, @Bokulich2018-yb, @Parks2021, @Parks2020, @Parks2018, @Rinke2021
 ```
 
