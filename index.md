@@ -3,6 +3,37 @@
 
 This page provides links to pre-trained taxonomic classifiers that can be used with the `q2-feature-classifier` plugin (@Bokulich2018-yb).
 
+::::{grid} 1 1 2 2
+
+```{card}
+:header: **Silva classifiers**
+
+**Download**: https://www.arb-silva.de/documentation/classifiers/qiime-2\
+**Citations**: @Robeson2020-ax, @Bokulich2018-yb, [Silva](#Silva-Citations)
+```
+
+```{card}
+:header: **GTDB classifiers**
+
+**Download**: [from Zenodo (DOI 10.5281/zenodo.19446101)](https://doi.org/10.5281/zenodo.19446101)\
+**Citations**: @Robeson2020-ax, @Bokulich2018-yb, @Parks2021, @Parks2020, @Parks2018, @Rinke2021
+```
+
+::::
+
+% TODO: link the tutorial's "Training a taxonomic classifier" section directly once docs.qiime2.org's embedded copy of the tutorial keeps its heading ids.
+
+```{card}
+:header: **Train your own classifier**
+
+If you don't find an existing classifier that meets your needs, you can train your own.
+See "Training a taxonomic classifier" in the [gut-to-soil axis tutorial](https://docs.qiime2.org/en/stable/tutorials/gut-to-soil/).
+The [RESCRIPt documentation](https://github.com/bokulich-lab/RESCRIPt#using-rescript) can help you prepare your reference data for classifier training.
+As always, reach out on the [QIIME 2 Forum](https://forum.qiime2.org) if you need help!
+
+**Citations**: @Robeson2020-ax, @Bokulich2018-yb, @Kaehler2019-lq
+```
+
 :::{note} Security note
 
 Machine learning classifiers such as those provided here are different than other `Artifacts`, as they include code that will be run (as opposed to just static data).
@@ -26,29 +57,11 @@ Classifiers are specific to versions of [scikit-learn](https://scikit-learn.org/
 Be sure to match classifier versions with the version of QIIME 2 that you're using.
 :::
 
-## External references (2026.4 and beyond)
+## Classifiers for older QIIME 2 versions
 
-We are transitioning toward referencing external sites that host their own classifiers, as of the 2026.4 release.
-To find classifiers for use with 2026.4 and later, reference the following sites:
+### QIIME 2 2024.5 - 2026.1
 
-```{card}
-:header: **Silva classifiers**
-
-**Download**: https://www.arb-silva.de/documentation/classifiers/qiime-2\
-**Citations**: @Robeson2020-ax, @Bokulich2018-yb, [Silva](#Silva-Citations)
-```
-
-```{card}
-:header: **GTDB classifiers**
-
-**Download**: [from Zenodo (DOI 10.5281/zenodo.19446101)](https://doi.org/10.5281/zenodo.19446101)\
-**Citations**: @Robeson2020-ax, @Bokulich2018-yb, @Parks2021, @Parks2020, @Parks2018, @Rinke2021
-```
-
-
-## QIIME 2 2024.5 - 2026.1
-
-### Naive Bayes Classifiers
+#### Naive Bayes Classifiers
 
 ```{card}
 :header: **Silva 138 99% OTUs full-length sequences**
@@ -151,9 +164,9 @@ To find classifiers for use with 2026.4 and later, reference the following sites
 - [Greengenes2 has succeeded Greengenes 13_8](#GG2)
 ```
 
-## QIIME 2 2021.4-2024.2
+### QIIME 2 2021.4-2024.2
 
-### Naive Bayes Classifiers
+#### Naive Bayes Classifiers
 
 ```{card}
 :header: **Silva 138 99% OTUs full-length sequences**
@@ -229,7 +242,7 @@ To find classifiers for use with 2026.4 and later, reference the following sites
 **Citations**: @Robeson2020-ax, @Bokulich2018-yb
 ```
 
-### Weighted Taxonomic Classifiers
+#### Weighted Taxonomic Classifiers
 
 These 16S rRNA gene classifiers were trained with weights that take into account the fact that not all species are equally likely to be observed.
 If your sample comes from any of the 14 habitat types we tested, these weighted classifiers should give you superior classification precision.
@@ -274,9 +287,9 @@ Weights for a range of habitats [are available here](https://github.com/BenKaehl
 **Citations**: @Kaehler2019-lq, @Bokulich2018-yb
 ```
 
-## QIIME 2 2020.6-2021.2
+### QIIME 2 2020.6-2021.2
 
-### Naive Bayes Classifiers
+#### Naive Bayes Classifiers
 
 ```{card}
 :header: **Silva 138 99% OTUs full-length sequences**
@@ -326,9 +339,9 @@ Weights for a range of habitats [are available here](https://github.com/BenKaehl
 **Citations**: @McDonald2023-gq, @Bokulich2018-yb
 ```
 
-## QIIME 2 2020.2
+### QIIME 2 2020.2
 
-### Naive Bayes Classifiers
+#### Naive Bayes Classifiers
 
 ```{card}
 :header: **Silva 132 99% OTUs full-length sequences**
